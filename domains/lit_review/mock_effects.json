@@ -1,0 +1,54 @@
+{
+  "exact": {
+    "generate_keywords": {
+      "success": true,
+      "message": "Keywords generated.",
+      "new_facts": [
+        "holds(keywords_ready,1)."
+      ]
+    },
+    "search_papers": {
+      "success": true,
+      "message": "Candidate papers found.",
+      "new_facts": [
+        "holds(papers_found,1)."
+      ]
+    },
+    "filter_papers": {
+      "success": true,
+      "message": "Relevant papers filtered.",
+      "new_facts": [
+        "holds(papers_filtered,1).",
+        "holds(enough_papers,1)."
+      ]
+    },
+    "summarize_papers": {
+      "success": true,
+      "message": "Paper summaries ready.",
+      "new_facts": [
+        "holds(summaries_ready,1)."
+      ]
+    },
+    "group_themes": {
+      "success": true,
+      "message": "Themes grouped.",
+      "new_facts": [
+        "holds(themes_ready,1)."
+      ]
+    },
+    "draft_review": {
+      "success": true,
+      "message": "Draft written.",
+      "new_facts": [
+        "holds(draft_ready,1)."
+      ]
+    },
+    "revise_review": {
+      "success": true,
+      "message": "Review revised.",
+      "new_facts": [
+        "holds(review_revised,1)."
+      ]
+    }
+  }
+}

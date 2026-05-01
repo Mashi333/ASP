@@ -1,0 +1,124 @@
+{
+  "scenario": "demo_blocks_world",
+  "replans": 0,
+  "steps": [
+    {
+      "k": 1,
+      "plan_t": 1,
+      "action": "move(a,table)",
+      "success": true,
+      "message": "Moved a to table.",
+      "new_facts": [
+        "on(a,table,1)."
+      ],
+      "remove_facts": [
+        "on(a,b,1)."
+      ],
+      "facts_after_step": [
+        "on(b,table,1).",
+        "on(c,table,1).",
+        "on(a,table,1)."
+      ],
+      "data": {
+        "llm_raw": "{\"success\": true, \"message\": \"Moved a to table.\", \"new_facts\": [\"on(a,table,1).\"], \"remove_facts\": [\"on(a,b,1).\"], \"code\": \"\"}",
+        "parsed": {
+          "success": true,
+          "message": "Moved a to table.",
+          "new_facts": [
+            "on(a,table,1)."
+          ],
+          "remove_facts": [
+            "on(a,b,1)."
+          ],
+          "code": ""
+        },
+        "explanation": "Mock explainer: no step provided."
+      }
+    },
+    {
+      "k": 2,
+      "plan_t": 5,
+      "action": "move(b,a)",
+      "success": true,
+      "message": "Moved b to a.",
+      "new_facts": [
+        "on(b,a,1)."
+      ],
+      "remove_facts": [
+        "on(b,table,1)."
+      ],
+      "facts_after_step": [
+        "on(c,table,1).",
+        "on(a,table,1).",
+        "on(b,a,1)."
+      ],
+      "data": {
+        "llm_raw": "{\"success\": true, \"message\": \"Moved b to a.\", \"new_facts\": [\"on(b,a,1).\"], \"remove_facts\": [\"on(b,table,1).\"], \"code\": \"\"}",
+        "parsed": {
+          "success": true,
+          "message": "Moved b to a.",
+          "new_facts": [
+            "on(b,a,1)."
+          ],
+          "remove_facts": [
+            "on(b,table,1)."
+          ],
+          "code": ""
+        },
+        "explanation": "Mock explainer: no step provided."
+      }
+    },
+    {
+      "k": 3,
+      "plan_t": 6,
+      "action": "move(c,b)",
+      "success": true,
+      "message": "Moved c to b.",
+      "new_facts": [
+        "on(c,b,1)."
+      ],
+      "remove_facts": [
+        "on(c,table,1)."
+      ],
+      "facts_after_step": [
+        "on(a,table,1).",
+        "on(b,a,1).",
+        "on(c,b,1)."
+      ],
+      "data": {
+        "llm_raw": "{\"success\": true, \"message\": \"Moved c to b.\", \"new_facts\": [\"on(c,b,1).\"], \"remove_facts\": [\"on(c,table,1).\"], \"code\": \"\"}",
+        "parsed": {
+          "success": true,
+          "message": "Moved c to b.",
+          "new_facts": [
+            "on(c,b,1)."
+          ],
+          "remove_facts": [
+            "on(c,table,1)."
+          ],
+          "code": ""
+        },
+        "explanation": "Mock explainer: no step provided."
+      }
+    }
+  ],
+  "final_success": true,
+  "planning": [
+    {
+      "returncode": 0,
+      "stdout": "pyclingo version 5.8.0\nReading from ...20\\domains\\demo_blocks_world\\domain.lp ...\nSolving...\nAnswer: 1 (Time: 0.043s)\noccurs(move(a,table),1) occurs(move(b,a),5) occurs(move(c,b),6)\nOptimization: 3\nOPTIMUM FOUND\n\nModels       : 1\n  Optimum    : yes\nOptimization : 3\nCalls        : 1\nTime         : 0.043s (Solving: 0.00s 1st Model: 0.00s Unsat: 0.00s)\nCPU Time     : 0.016s\n",
+      "stderr": "",
+      "num_steps": 3,
+      "facts_used": [
+        "on(a,b,1).",
+        "on(b,table,1).",
+        "on(c,table,1)."
+      ]
+    }
+  ],
+  "initial_facts": [
+    "on(a,b,1).",
+    "on(b,table,1).",
+    "on(c,table,1)."
+  ]
+}
